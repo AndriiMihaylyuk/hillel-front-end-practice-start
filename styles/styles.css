@@ -213,13 +213,21 @@ body {
 .support__media__box {
     display: flex;
     flex-direction: column;
-    gap: 68px;
+    justify-content: space-between;
 }
 
 .support__box {
     display: flex;
     flex-direction: column;
     gap: 18px;
+    height: 55%;
+}
+
+.support {
+    font-weight: 600;
+    font-size: 24px;
+    text-decoration: none;
+    color: #FBFBFC;
 }
 
 .logo__footer {
@@ -227,6 +235,12 @@ body {
     line-height: 30px;
     font-weight: 800;
     color: #FBFBFC;
+    margin-top: 42px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    display: flex;
+    gap: 14px;
+    align-items: center;
 }
 
 .social__media__box {
@@ -238,6 +252,28 @@ body {
     display: flex;
     width: 75%;
     gap: 200px;
+}
+
+.sitemap__title {
+    font-weight: 600;
+    font-size: 18px;
+    color: #FBFBFC;
+    margin-bottom: 25px;
+}
+
+.sitemap__list{
+    display: flex;
+    flex-direction: column;
+    padding: 0%;
+    margin: 0%;
+    gap: 10px;
+}
+
+.sitemap__list-items{
+    font-weight: 400;
+    font-size: 18px;
+    text-decoration: none;
+    color: #EFEFF2;
 }
 
 .copyright{
